@@ -1,0 +1,71 @@
+/* fundo simples */
+body {
+    background-color: #2c3e50;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 100px;
+}
+
+/* titulo */
+h1 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 50px;
+}
+
+/* o botão */
+.meuBotao {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 20px 50px;
+    font-size: 24px;
+    border-radius: 10px;
+    cursor: pointer;
+    
+    /* animação */
+    animation-name: girarMudar;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+/* quando passa o mouse */
+.meuBotao:hover {
+    transform: scale(1.1);
+}
+
+/* quando clica */
+.meuBotao:active {
+    transform: scale(0.9);
+}
+
+/* a animação */
+@keyframes girarMudar {
+    0% {
+        transform: rotate(0deg);
+        background-color: #e74c3c;
+    }
+    25% {
+        transform: rotate(90deg);
+        background-color: #f1c40f;
+    }
+    50% {
+        transform: rotate(180deg);
+        background-color: #2ecc71;
+    }
+    75% {
+        transform: rotate(270deg);
+        background-color: #3498db;
+    }
+    100% {
+        transform: rotate(360deg);
+        background-color: #e74c3c;
+    }
+}
+
+/* texto de baixo */
+p {
+    color: #bdc3c7;
+    margin-top: 40px;
+    font-size: 16px;
+}
